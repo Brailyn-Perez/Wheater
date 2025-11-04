@@ -1,0 +1,6 @@
+@Wheater.Api_HostAddress = http://localhost:5093
+
+GET {{Wheater.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
